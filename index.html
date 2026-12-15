@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Generador de números que simula la lotería primitiva, Author: Carlos Yordan G. H.">
+    <title>Generador de números aleatorios</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="imagenes/favicon-32x32.png" type="image/x-icon">
+</head>
+
+<body>
+    <header class="banner">
+        <div>
+            <img src="imagenes/number.png" alt="logo">
+        </div>
+        <div class="titulo">
+            <p id="titulo">Simulador de Lotería: La Primitiva</p>
+        </div>
+    </header>
+    <main>
+        <div class="contenedor">
+            <p>GENERADOR ALEATORIO</p>
+
+            <div class="listado" id="resultado">
+                <div class="numero">_</div>
+                <div class="numero">_</div>
+                <div class="numero">_</div>
+                <div class="numero">_</div>
+                <div class="numero">_</div>
+                <div class="numero">_</div>
+            </div>
+
+            <button onclick="generarNumeros()">Generar</button>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <p id="pie"> &copy; Todos los derechos reservados. 2026</p>
+        </div>
+    </footer>
+</body>
+<script src="logic.js"></script>
+
+</html>
